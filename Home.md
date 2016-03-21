@@ -1,6 +1,9 @@
 Welcome to the socketio-cocoa wiki!
 
-URLs should update as below,
-AsyncSocket http://code.google.com/p/cocoaasyncsocket/
+Dependancies should updates as below,
 
-https://github.com/robbiehanson/CocoaAsyncSocket
+
+Depends on
+
+AsyncSocket https://github.com/robbiehanson/CocoaAsyncSocket
+Cocoa WebSocket https://github.com/couchbaselabs/WebSockets-Cocoa
